@@ -8,14 +8,14 @@
 #include "roots.h"
 
 // Fill in your existing private configuration; do not publish credentials.
-const char* SSID = "OnePlus Nord CE 2 Lite 5G";
-const char* PASS = "AKTM@2231";
-const char* DB = "https://st-d5d95-default-rtdb.firebaseio.com";
-const char* API_KEY = "AIzaSyComsCnSr9F-Tjs5IWAP94n2CksPYKGBz8";
-const char* EMAIL = "muvvalapraneeth@gmail.com";
-const char* PASSWORD = "AKTM@2231";
-const char* BOT = "9187398551:AAEnEVqsT8ZSQGUgsdNhbD-UmRmaCEBkXzM";
-const char* CHAT = "5894540112";
+const char* SSID = "";
+const char* PASS = "";
+const char* DB = "";
+const char* API_KEY = "";
+const char* EMAIL = "";
+const char* PASSWORD = "";
+const char* BOT = "";
+const char* CHAT = "";
 
 const char *CONTROL_KEY = "YourPrivateControlKey123"; // set a unique secret; must match Python environment
 const char* AP_PASSWORD = "AgriExpo2026"; // change for your private demo
